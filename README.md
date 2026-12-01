@@ -1,10 +1,5 @@
 # RAG-MCP Knowledge Assistant
 
-[![Python 3.11](https://img.shields.io/badge/Python-3.11-blue.svg)](https://www.python.org/downloads/release/python-3110/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.142-009688.svg)](https://fastapi.tiangolo.com/)
-[![FastMCP](https://img.shields.io/badge/MCP-FastMCP-purple.svg)](https://github.com/modelcontextprotocol/python-sdk)
-[![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-orange.svg)](https://www.trychroma.com/)
-[![Docker](https://img.shields.io/badge/Docker-Ready-2496ED.svg)](https://www.docker.com/)
 
 A modular **Retrieval-Augmented Generation (RAG)** knowledge assistant built on the **Model Context Protocol (MCP)**. It indexes multi-domain product documentation into **ChromaDB**, exposes domain-scoped retrieval tools via a **FastMCP** server, and serves grounded answers through a **FastAPI** REST interface using local Hugging Face models.
 
